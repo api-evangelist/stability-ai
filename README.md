@@ -97,55 +97,49 @@ Everything profiled for Stability AI is published on APIs.io rather than in this
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/stability-ai/](https://apis.io/graphqls/stability-ai/stability-ai-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Stability Ai Agentic Access](https://apis.io/agentic-access/stability-ai/stability-ai-agentic-access/)
+- [Stability AI Agentic Access](https://apis.io/agentic-access/stability-ai/stability-ai-agentic-access/)
 
-#### JSON Schema (27)
+#### JSON Schema (52)
 
 The data models the API reads and writes.
 
+- [AsyncGenerationResponse](https://apis.io/schemas/stability-ai/stability-ai-async-generation-response/)
 - [AsyncGenerationResponse](https://apis.io/schemas/stability-ai/stability-ai-asyncgenerationresponse/)
+- [ConservativeUpscaleRequest](https://apis.io/schemas/stability-ai/stability-ai-conservative-upscale-request/)
 - [ConservativeUpscaleRequest](https://apis.io/schemas/stability-ai/stability-ai-conservativeupscalerequest/)
+- [ControlImageResponse](https://apis.io/schemas/stability-ai/stability-ai-control-image-response/)
 - [ControlImageResponse](https://apis.io/schemas/stability-ai/stability-ai-controlimageresponse/)
+- [CreativeUpscaleRequest](https://apis.io/schemas/stability-ai/stability-ai-creative-upscale-request/)
 - [CreativeUpscaleRequest](https://apis.io/schemas/stability-ai/stability-ai-creativeupscalerequest/)
+- [EditImageResponse](https://apis.io/schemas/stability-ai/stability-ai-edit-image-response/)
 - [EditImageResponse](https://apis.io/schemas/stability-ai/stability-ai-editimageresponse/)
+- [EraseRequest](https://apis.io/schemas/stability-ai/stability-ai-erase-request/)
 - [EraseRequest](https://apis.io/schemas/stability-ai/stability-ai-eraserequest/)
 - [ErrorResponse](https://apis.io/schemas/stability-ai/stability-ai-errorresponse/)
+- [FastUpscaleRequest](https://apis.io/schemas/stability-ai/stability-ai-fast-upscale-request/)
 - [FastUpscaleRequest](https://apis.io/schemas/stability-ai/stability-ai-fastupscalerequest/)
+- [GenerateCoreRequest](https://apis.io/schemas/stability-ai/stability-ai-generate-core-request/)
+- [GenerateImageResponse](https://apis.io/schemas/stability-ai/stability-ai-generate-image-response/)
+- [GenerateSD3Request](https://apis.io/schemas/stability-ai/stability-ai-generate-sd3-request/)
+- [GenerateUltraRequest](https://apis.io/schemas/stability-ai/stability-ai-generate-ultra-request/)
+- [Generate3DResponse](https://apis.io/schemas/stability-ai/stability-ai-generate3-dresponse/)
 - [Generate3DResponse](https://apis.io/schemas/stability-ai/stability-ai-generate3dresponse/)
 - [GenerateCoreRequest](https://apis.io/schemas/stability-ai/stability-ai-generatecorerequest/)
 - [GenerateImageResponse](https://apis.io/schemas/stability-ai/stability-ai-generateimageresponse/)
 - [GenerateSD3Request](https://apis.io/schemas/stability-ai/stability-ai-generatesd3request/)
 - [GenerateUltraRequest](https://apis.io/schemas/stability-ai/stability-ai-generateultrarequest/)
-- [Stability AI Image Generation](https://apis.io/schemas/stability-ai/stability-ai-image-generation/)
-- [ImageToVideoRequest](https://apis.io/schemas/stability-ai/stability-ai-imagetovideorequest/)
-- [InpaintRequest](https://apis.io/schemas/stability-ai/stability-ai-inpaintrequest/)
-- [OutpaintRequest](https://apis.io/schemas/stability-ai/stability-ai-outpaintrequest/)
-- [RemoveBackgroundRequest](https://apis.io/schemas/stability-ai/stability-ai-removebackgroundrequest/)
-- [ReplaceBackgroundAndRelightRequest](https://apis.io/schemas/stability-ai/stability-ai-replacebackgroundandrelightrequest/)
-- [SearchAndRecolorRequest](https://apis.io/schemas/stability-ai/stability-ai-searchandrecolorrequest/)
-- [SearchAndReplaceRequest](https://apis.io/schemas/stability-ai/stability-ai-searchandreplacerequest/)
-- [SketchControlRequest](https://apis.io/schemas/stability-ai/stability-ai-sketchcontrolrequest/)
-- [StableFast3DRequest](https://apis.io/schemas/stability-ai/stability-ai-stablefast3drequest/)
-- [StructureControlRequest](https://apis.io/schemas/stability-ai/stability-ai-structurecontrolrequest/)
-- [StyleControlRequest](https://apis.io/schemas/stability-ai/stability-ai-stylecontrolrequest/)
-- …and 2 more published on APIs.io
+- …and 27 more published on APIs.io
 
 #### JSON Structure (2)
 
 Data models expressed in JSON Structure.
 
-- [Stability Ai Image Generation Structure](https://apis.io/json-structure/stability-ai/stability-ai-image-generation-structure/)
-- [Stability Ai Structure](https://apis.io/json-structure/stability-ai/stability-ai-structure/)
+- [Stability AI Image Generation Structure](https://apis.io/json-structure/stability-ai/stability-ai-image-generation-structure/)
+- [Stability AI Structure](https://apis.io/json-structure/stability-ai/stability-ai-structure/)
 
 #### JSON-LD (1)
 
@@ -163,7 +157,7 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Stability Ai Generate Image Core Example](https://apis.io/examples/stability-ai/stability-ai-generate-image-core-example/)
+- [Stability AI Generate Image Core Example](https://apis.io/examples/stability-ai/stability-ai-generate-image-core-example/)
 
 #### Collections (42)
 
@@ -207,26 +201,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Stability Ai Authentication](https://apis.io/security/stability-ai/stability-ai-authentication/)
-- [Stability Ai Domain Security](https://apis.io/security/stability-ai/stability-ai-domain-security/)
+- [Stability AI Authentication](https://apis.io/security/stability-ai/stability-ai-authentication/)
+- [Stability AI Domain Security](https://apis.io/security/stability-ai/stability-ai-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Stability Ai Plans Pricing](https://apis.io/plans/stability-ai/stability-ai-plans-pricing/)
+- [Stability AI Plans Pricing](https://apis.io/plans/stability-ai/stability-ai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Stability Ai Rate Limits](https://apis.io/rate-limits/stability-ai/stability-ai-rate-limits/)
+- [Stability AI Rate Limits](https://apis.io/rate-limits/stability-ai/stability-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Stability Ai Finops](https://apis.io/finops/stability-ai/stability-ai-finops/)
+- [Stability AI Finops](https://apis.io/finops/stability-ai/stability-ai-finops/)
 
 ## Where to find this API
 
@@ -234,25 +228,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://stability.ai)
 - [Documentation](https://platform.stability.ai/docs/getting-started)
+- [Getting started](https://docs.stability.ai/getting-started)
+- [API reference](https://docs.stability.ai/api-reference)
 - [Pricing](https://stability.ai/api-pricing-update-25)
+- [Changelog](https://docs.stability.ai/release-notes)
 - [Blog](https://stability.ai/news-updates)
+- [Trust centre](https://trust.stability.ai/)
 - [Terms of service](https://stability.ai/terms-of-service)
 - [Privacy policy](https://stability.ai/privacy-policy)
+- [Status](https://status.stability.ai)
 
 ## API Evangelist rating
 
-**Kin Score 43.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 54.8 |
+| Contract quality | 61.7 |
 | Contract governance | 27.3 |
-| Operational transparency | 13.2 |
-| Developer ergonomics | 25.0 |
-| Access clarity | 63.2 |
+| Operational transparency | 11.9 |
+| Developer ergonomics | 34.5 |
+| Access clarity | 72.3 |
 
-**Agent readiness 25.3** — agent-aware
+**Agent readiness 24.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -277,8 +276,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.7** — AI & Biometrics
+**Regulatory alignment 17.3** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/stability-ai/](https://apis.io/providers/stability-ai/).
 
